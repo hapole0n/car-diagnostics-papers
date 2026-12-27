@@ -12,7 +12,7 @@ Samochód cały czas mierzy sam siebie: temperatury, ciśnienia, napięcia, prę
 
 ## Jedno zdanie z pracy, sprawdzone
 
-Praca mówi, że każdy parametr jest bezpośrednio związany ze swoim czujnikiem i że dzięki temu monitorowanie jest dokładniejsze. `obd-read` sprawdza to na 40 symulowanych samochodach, w których jeden czujnik stopniowo się rozstraja. Dla czujnika temperatury cieczy zdanie się zgadza. Dla przepływomierza powietrza nie: jego własny odczyt pokazuje usterkę jako ostatni z pięciu parametrów.
+Praca mówi, że każdy parametr jest bezpośrednio związany ze swoim czujnikiem i że dzięki temu monitorowanie jest dokładniejsze. `obd-read` sprawdza to na 40 symulowanych samochodach, w których jeden czujnik stopniowo traci kalibrację. Dla czujnika temperatury cieczy zdanie się zgadza. Dla przepływomierza powietrza nie: jego własny odczyt pokazuje usterkę jako ostatni z pięciu parametrów.
 
 ![Osiem parametrów jednego symulowanego samochodu. Najpierw czerwienieją bilans powietrza i korekty paliwa, na końcu sam przepływomierz](../../docs/assets/race.gif)
 
@@ -24,7 +24,7 @@ Zdania w tekście zostały takie, jakie były. Każdy z tych punktów ma tam wid
 
 | Praca mówi | Co wyszło teraz |
 |---|---|
-| Każdy parametr jest bezpośrednio związany ze swoim czujnikiem. | W symulacji przepływomierza, który się rozstraja, to nieprawda, zob. wyżej. |
+| Każdy parametr jest bezpośrednio związany ze swoim czujnikiem. | W symulacji przepływomierza, który traci kalibrację, to nieprawda, zob. wyżej. |
 | Średnia z wielu odczytów zmniejsza błędy przypadkowe. | Prawda. 100 odczytów zmniejsza błąd z 0,16 do 0,016 g/s. Czujnik, który zaniża o 10 %, dalej myli się o 1,0 g/s, średnia nic tu nie daje. |
 | Nowe parametry diagnostyczne nie są znormalizowane. | Prawda w połowie. Podstawowe parametry bieżące i kody są w normach SAE J1979 i J2012, dodatki producentów nie. |
 | Skanery OBD-II działają z autami po 1996 roku. | To przepis z USA. W Unii zaczęło się to w 2000 i 2001 roku dla aut benzynowych, w 2003 i 2004 dla aut z silnikiem Diesla. |

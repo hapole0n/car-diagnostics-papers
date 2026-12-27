@@ -18,7 +18,7 @@ Zdjęcia pochodzą z referatu. Czwartego tu nie ma, bo widać na nim twarze.
 
 ![Trzy zdjęcia: oscyloskop na otwartej komorze silnika, tester z mapą modułów Forda, prace przy wiązce przewodów](../../docs/assets/photo_workshop.webp)
 
-Referat mówi, że sam kod usterki może nie wystarczyć, bo trzeba wiedzieć, które parametry porównać i w jakich warunkach. Symulacja z tego repozytorium pokazuje taki przypadek. Rozstrojony przepływomierz i nieszczelny wąż dają ten sam skutek: sterownik dodaje paliwa. Na biegu jałowym obie usterki wyglądają źle. Przy dużym przepływie powietrza nieszczelność prawie znika, a błąd czujnika zostaje.
+Referat mówi, że sam kod usterki może nie wystarczyć, bo trzeba wiedzieć, które parametry porównać i w jakich warunkach. Symulacja z tego repozytorium pokazuje taki przypadek. Rozkalibrowany przepływomierz i nieszczelny wąż dają ten sam skutek: sterownik dodaje paliwa. Na biegu jałowym obie usterki wyglądają źle. Przy dużym przepływie powietrza nieszczelność prawie znika, a błąd czujnika zostaje.
 
 ![Słupki: korekty paliwa na biegu jałowym i przy dużym przepływie dla sprawnego auta, zaniżającego czujnika i nieszczelnego węża](../../docs/assets/pattern.png)
 

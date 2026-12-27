@@ -10,7 +10,7 @@
 
 Dwie prace i prezentacja z lat 2024-2026 o diagnostyce i elektronice samochodów. Każda ma stronę, która w minutę mówi, o czym jest. Teksty są po polsku, strony po polsku i angielsku. W grudniu 2026 przeczytałem je jeszcze raz: 20 uwag pokazuje, co jest błędne, nieaktualne albo bez źródła.
 
-Jedno zdanie z 2024 roku dało się sprawdzić: że każdy parametr jest bezpośrednio związany ze swoim czujnikiem. Dla 40 symulowanych samochodów z rozstrojonym przepływomierzem powietrza to nieprawda. **Korekty paliwa pokazują usterkę, gdy czujnik myli się o 9 %, a jego własny odczyt dopiero przy 16 %, jako ostatni z pięciu parametrów.**
+Jedno zdanie z 2024 roku dało się sprawdzić: że każdy parametr jest bezpośrednio związany ze swoim czujnikiem. Dla 40 symulowanych samochodów z rozkalibrowanym przepływomierzem powietrza to nieprawda. **Korekty paliwa pokazują usterkę, gdy czujnik myli się o 9 %, a jego własny odczyt dopiero przy 16 %, jako ostatni z pięciu parametrów.**
 
 ![Trzy zdjęcia: oscyloskop na otwartej komorze silnika, tester z mapą modułów Forda, prace przy wiązce przewodów](docs/assets/photo_workshop.webp)
 
@@ -31,11 +31,11 @@ Poza tym repozytorium, ale na ten sam temat:
 
 [Lista źródeł](reading-list.pl.md) mówi, na czym opierają się teksty i które pozycje wymagają uwagi.
 
-## Który parametr pierwszy pokazuje, że czujnik się rozstraja?
+## Który parametr pierwszy pokazuje dryf czujnika?
 
 ![Osiem parametrów jednego symulowanego samochodu. Najpierw czerwienieją bilans powietrza i korekty paliwa, na końcu sam przepływomierz](docs/assets/race.gif)
 
-`obd-read` to mały program, który nie potrzebuje sprzętu. Zna wzory 20 parametrów bieżących OBD-II (usługa 01) i symuluje 20 minut jazdy przez miasto i szybką drogą. Po pięciu minutach jeden czujnik zaczyna się rozstrajać. Każdy parametr jest porównywany z 60 sprawnymi samochodami według tej samej reguły.
+`obd-read` to mały program, który nie potrzebuje sprzętu. Zna wzory 20 parametrów bieżących OBD-II (usługa 01) i symuluje 20 minut jazdy przez miasto i szybką drogą. Po pięciu minutach jeden czujnik zaczyna tracić kalibrację. Każdy parametr jest porównywany z 60 sprawnymi samochodami według tej samej reguły.
 
 | Parametr | PID | Alarm przy błędzie czujnika | W ilu z 40 aut |
 |---|---|---|---|
@@ -62,7 +62,7 @@ Dla czujnika temperatury cieczy zdanie z 2024 roku się zgadza. Przy innych uste
 
 ### Stara usterka
 
-W tej jeździe czujnik rozstraja się szybko. W prawdziwym aucie trwa to zwykle miesiące i sterownik zdąży nauczyć się korekty. Dlatego w drugim teście usterka ma przez całą jazdę tę samą wielkość.
+W tej jeździe dryf jest szybki. W prawdziwym aucie trwa zwykle miesiące i sterownik zdąży nauczyć się korekty. Dlatego w drugim teście usterka ma przez całą jazdę tę samą wielkość.
 
 ![Najmniejszy błąd, który pokazuje każdy parametr. W porównaniu z innymi autami korekty potrzebują około 7 %, sam czujnik 14 %. W porównaniu z tym samym autem 1,5 % i 11 %](docs/assets/sizes.png)
 
@@ -88,14 +88,14 @@ Pierwsze miejsce się zmienia, ostatnie nie: sam czujnik jest ostatni w sześciu
 
 ![Korekty paliwa na biegu jałowym i przy dużym przepływie powietrza dla sprawnego auta, zaniżającego czujnika i nieszczelnego węża](docs/assets/pattern.png)
 
-Na biegu jałowym rozstrojony czujnik i nieszczelny wąż wyglądają tak samo, a w samochodzie oba mogą zapisać ten sam kod P0171, mieszanka zbyt uboga. Rozróżnia je dopiero spojrzenie na korekty pod obciążeniem. Referat z 2026 roku mówi, że sam kod może nie wystarczyć, i to jest taki przypadek.
+Na biegu jałowym rozkalibrowany czujnik i nieszczelny wąż wyglądają tak samo, a w samochodzie oba mogą zapisać ten sam kod P0171, mieszanka zbyt uboga. Rozróżnia je dopiero spojrzenie na korekty pod obciążeniem. Referat z 2026 roku mówi, że sam kod może nie wystarczyć, i to jest taki przypadek.
 
 ## Jak to działa
 
 ```mermaid
 flowchart LR
   A[trasa, kierowca, pogoda] --> B[silnik: powietrze, ciśnienie, rozgrzewanie]
-  B --> C[czujniki, jeden się rozstraja]
+  B --> C[czujniki, jeden dryfuje]
   C --> D[sterownik: paliwo = powietrze x korekty]
   D --> E[sonda lambda: bogata lub uboga]
   E -->|korekty| D
