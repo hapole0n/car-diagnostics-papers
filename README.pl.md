@@ -81,8 +81,9 @@ To, jak bardzo różnią się sprawne auta, jest założone, a nie zmierzone. Dl
 | bez oparów paliwa ze zbiornika | 6,9 | 7,7 | 8,4 | **2,0** | 13,8 | 15,7 |
 | dwa razy więcej oparów | **6,9** | 13,3 | 13,3 | - | 13,8 | 15,7 |
 | korekta długoterminowa uczy się cztery razy wolniej | 6,9 | 9,1 | 12,0 | **5,7** | 13,8 | 15,7 |
+| pierwsza wersja modelu, zob. niżej | 7,2 | 7,6 | 8,4 | **1,3** | 13,8 | 15,6 |
 
-Pierwsze miejsce się zmienia, ostatnie nie: sam czujnik jest ostatni w sześciu przypadkach, a w siódmym alarm z niego jest w mniej niż połowie aut.
+Pierwsze miejsce się zmienia, ostatnie nie: sam czujnik jest ostatni w siedmiu przypadkach, a w ósmym alarm z niego jest w mniej niż połowie aut.
 
 ### Czujnik czy wąż?
 
@@ -114,7 +115,7 @@ flowchart LR
 
 | Co było źle | Co zrobiłem |
 |---|---|
-| Pierwsze sprawne auta były zbyt idealne. Korekta krótkoterminowa wygrywała w 38 z 40 aut, przy błędzie 1,9 %. | Prawdziwe korekty zmieniają się też przez opary paliwa ze zbiornika i dlatego, że żaden czujnik nie jest równie dokładny na biegu jałowym i przy dużym przepływie. Gdy model ma jedno i drugie, korekta krótkoterminowa nie jest już pierwsza. |
+| Pierwsze sprawne auta były zbyt idealne: bez oparów paliwa ze zbiornika i z przepływomierzem równie dokładnym na biegu jałowym i przy dużym przepływie. Pierwsza była korekta krótkoterminowa, przy błędzie 1,3 %. | Model ma teraz jedno i drugie. Korekty sprawnego auta zmieniają się bardziej i korekta krótkoterminowa nie jest już pierwsza. Dawny wynik jest w ostatnim wierszu tabeli założeń. |
 | Przy starej usterce program interpolował poniżej najmniejszego sprawdzonego błędu i podawał 0,5 %. | Teraz podaje najmniejszy sprawdzony błąd, 1 %, a wykres dodaje „or less”, czyli „lub mniej”. |
 | Gdy plik PDF z 2026 roku stawał się tekstem, cztery akapity połączyły się z poprzednimi. | Poprawiony został krok, który znajduje początek akapitu, a słowa z PDF i z pliku tekstowego zostały policzone i porównane. |
 | Bibliografia z 2024 roku była pusta, a z 44 pozycji z 2026 roku jedna nie jest nigdzie cytowana. | Uwagi w tekstach i [lista źródeł](reading-list.pl.md). |

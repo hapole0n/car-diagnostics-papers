@@ -89,7 +89,8 @@ def test_table_of_the_assumptions(name):
         assert " | ".join(cells) in text
         last += max(found, key=row.get) == "maf"
         assert row["maf"] is None or max(found, key=row.get) == "maf"
-    assert last == 6
+    assert last == 7
+    assert f"{100 * RESULTS['assumptions']['first version of the model']['stft']:.1f} %. |" in text
 
 
 def test_sensor_or_hose():

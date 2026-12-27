@@ -54,6 +54,7 @@ class Car:
     torque: float = 178.0  # Nm at the pistons at 100 kPa
     thermostat: float = 89.0  # degrees C
     purge: float = 0.05  # largest part of the fuel that comes as vapour from the tank
+    bend: float = 0.02  # typical difference of the error of an air flow sensor between idle and ten times the air
     learning: float = 40.0  # s, how slowly the long term trim takes over what the short term trim found
 
 
@@ -144,7 +145,7 @@ def drive(faults: list[Fault], seed: int = 0, spread: float = 1.0, car: Car | No
     ambient = rng.normal(15, 4, n)
     baro = rng.normal(100, 0.7, n)
     k_maf = 1 + spread * rng.normal(0, 0.015, n)
-    tilt = spread * rng.normal(0, 0.02, n)  # a sensor may be right at idle and 2 % off at ten times the air
+    tilt = spread * car.bend * rng.normal(0, 1, n)
     k_inj = 1 + spread * rng.normal(0, 0.02, n)
     k_map = spread * rng.normal(0, 0.8, n)
     k_ect = spread * rng.normal(0, 0.8, n)

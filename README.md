@@ -81,8 +81,9 @@ How much healthy cars differ from each other is assumed, not measured. So the ra
 | no petrol vapour from the tank | 6.9 | 7.7 | 8.4 | **2.0** | 13.8 | 15.7 |
 | twice the vapour | **6.9** | 13.3 | 13.3 | - | 13.8 | 15.7 |
 | long term trim learns four times slower | 6.9 | 9.1 | 12.0 | **5.7** | 13.8 | 15.7 |
+| first version of the model, see below | 7.2 | 7.6 | 8.4 | **1.3** | 13.8 | 15.6 |
 
-The first place changes, the last one does not: the sensor itself is last in six cases, and in the seventh fewer than half of the cars show anything in it.
+The first place changes, the last one does not: the sensor itself is last in seven cases, and in the eighth fewer than half of the cars show anything in it.
 
 ### Sensor or hose?
 
@@ -114,7 +115,7 @@ flowchart LR
 
 | What was wrong | What I did |
 |---|---|
-| The first healthy cars were too perfect. The short term trim won in 38 of 40 cars, at an error of 1.9 %. | Real trims also move because of petrol vapour from the tank and because no sensor is equally exact at idle and at full air. With both in the model the short term trim is not first any more. |
+| The first healthy cars were too perfect: no petrol vapour from the tank, and an air flow sensor equally exact at idle and at full air. The short term trim was first, at an error of 1.3 %. | Both are in the model now. The trims of a healthy car move more, and the short term trim is not first any more. The last row of the table of assumptions keeps the old result. |
 | With an old fault the program interpolated below the smallest error that it had tested, and printed 0.5 %. | It now gives the smallest tested error, 1 %, and the chart says "or less". |
 | When the PDF of 2026 became a text file, four paragraphs were joined to the one before them. | The step that finds the beginning of a paragraph was corrected, and the words of the PDF and of the text file were counted and compared. |
 | The bibliography of 2024 was empty, and of the 44 entries of 2026 one is never cited. | Notes in the texts and the [reading list](reading-list.md). |

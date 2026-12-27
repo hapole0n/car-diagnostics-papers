@@ -129,6 +129,7 @@ ASSUMPTIONS = {
     "no petrol vapour from the tank": {"car": Car(purge=0.0)},
     "twice the vapour": {"car": Car(purge=0.10)},
     "long term trim learns four times slower": {"car": Car(learning=160.0)},
+    "first version of the model": {"car": Car(purge=0.0, bend=0.0)},
 }
 
 

@@ -891,6 +891,14 @@
    "stft": 0.0574,
    "load": 0.1377,
    "maf": 0.1567
+  },
+  "first version of the model": {
+   "balance": 0.0717,
+   "trim": 0.0757,
+   "ltft": 0.0844,
+   "stft": 0.0134,
+   "load": 0.138,
+   "maf": 0.1563
   }
  }
 }
