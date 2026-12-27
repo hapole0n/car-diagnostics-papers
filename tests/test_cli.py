@@ -1,5 +1,7 @@
 import copy
 import json
+import subprocess
+import sys
 from pathlib import Path
 
 import pytest
@@ -25,6 +27,17 @@ def test_refusal_ends_with_an_error(capsys):
 def test_table(capsys):
     assert main(["pids"]) == 0
     assert "7DF 02 01 0C" in capsys.readouterr().out
+
+
+def test_closed_pipe_is_no_error():
+    """`obd-read pids | head -1`: the reader goes away before the table is finished."""
+    code = "import sys; from obd_read.cli import main; sys.stdin.readline(); sys.exit(main(['pids']))"
+    run = subprocess.Popen([sys.executable, "-c", code], stdin=-1, stdout=-1, stderr=-1, text=True)
+    run.stdout.close()
+    run.stdin.write("go\n")
+    run.stdin.close()
+    assert run.wait(timeout=60) == 0
+    assert "Traceback" not in run.stderr.read()
 
 
 def test_drive_as_csv(tmp_path):
