@@ -834,5 +834,63 @@
     }
    }
   }
+ },
+ "assumptions": {
+  "as above, with fewer cars": {
+   "balance": 0.0691,
+   "trim": 0.0887,
+   "ltft": 0.0921,
+   "stft": null,
+   "load": 0.1377,
+   "maf": 0.1567
+  },
+  "other drivers, weather and cars": {
+   "balance": 0.0708,
+   "trim": 0.0923,
+   "ltft": 0.0983,
+   "stft": null,
+   "load": 0.1484,
+   "maf": 0.1559
+  },
+  "cars of a model differ half as much": {
+   "balance": 0.0592,
+   "trim": 0.0732,
+   "ltft": 0.0753,
+   "stft": null,
+   "load": 0.1366,
+   "maf": 0.1562
+  },
+  "cars of a model differ twice as much": {
+   "balance": 0.1078,
+   "trim": 0.1566,
+   "ltft": 0.157,
+   "stft": null,
+   "load": 0.1516,
+   "maf": null
+  },
+  "no petrol vapour from the tank": {
+   "balance": 0.0691,
+   "trim": 0.077,
+   "ltft": 0.0841,
+   "stft": 0.02,
+   "load": 0.1377,
+   "maf": 0.1567
+  },
+  "twice the vapour": {
+   "balance": 0.0691,
+   "trim": 0.1327,
+   "ltft": 0.1334,
+   "stft": null,
+   "load": 0.1377,
+   "maf": 0.1567
+  },
+  "long term trim learns four times slower": {
+   "balance": 0.0691,
+   "trim": 0.0908,
+   "ltft": 0.12,
+   "stft": 0.0574,
+   "load": 0.1377,
+   "maf": 0.1567
+  }
  }
 }

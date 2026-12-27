@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from obd_read.detect import averaging, pattern, race, threshold
+from obd_read.detect import assumptions, averaging, pattern, race, threshold
 from obd_read.engine import FAULTS, FULL
 
 SECONDS = 25  # a median may move by this much when another version of numpy rounds differently
@@ -15,6 +15,7 @@ PARTS = {
     "old_same_car": lambda: threshold(spread=0.0),
     "pattern": pattern,
     "averaging": averaging,
+    "assumptions": assumptions,
 }
 
 
@@ -47,6 +48,11 @@ def differences(old: dict, new: dict) -> list[str]:
                 b = new[group]["faults"][kind]["sizes"][key]
                 if (a is None) != (b is None) or (a is not None and abs(a - b) > 0.1 * FULL[kind]):
                     out.append(f"{group}, {kind}, {key}: {a} before, {b} now")
+    for name, was in old["assumptions"].items() if "assumptions" in new else []:
+        for key, a in was.items():
+            b = new["assumptions"][name][key]
+            if (a is None) != (b is None) or (a is not None and abs(a - b) > 0.02):
+                out.append(f"assumptions, {name}, {key}: {a} before, {b} now")
     for kind, was in old["pattern"].items() if "pattern" in new else []:
         for place, value in was.items():
             if abs(value - new["pattern"][kind][place]) > 0.5:

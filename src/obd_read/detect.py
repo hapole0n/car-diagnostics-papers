@@ -16,7 +16,7 @@ from __future__ import annotations
 
 import numpy as np
 
-from obd_read.engine import FAULTS, FULL, SIGNALS, Fault, air_flow, drive
+from obd_read.engine import FAULTS, FULL, SIGNALS, Car, Fault, air_flow, drive
 from obd_read.pids import BY_KEY
 
 WINDOW, HOLD, START = 60, 10, 300
@@ -82,15 +82,15 @@ def pick(log: dict[str, np.ndarray], part: slice) -> dict[str, np.ndarray]:
     return {k: x[:, part] for k, x in log.items()}
 
 
-def race(cars: int = 40, healthy: int = 60, spread: float = 1.0, seed: int = 2026) -> dict:
+def race(cars=40, healthy=60, spread=1.0, seed=2026, kinds: tuple[str, ...] = KINDS, car: Car | None = None) -> dict:
     """Times of the first alarm for every fault and every value. Everything is simulated."""
-    faults = [Fault()] * (3 * healthy) + [Fault(k, FULL[k]) for k in KINDS for _ in range(cars)]
-    log = with_calculated(drive(faults, seed, spread))
+    faults = [Fault()] * (3 * healthy) + [Fault(k, FULL[k]) for k in kinds for _ in range(cars)]
+    log = with_calculated(drive(faults, seed, spread, car))
     groups = [pick(log, slice(i * healthy, (i + 1) * healthy)) for i in range(3)]
     reference = Reference(groups[0], groups[1])
     false_alarms = {k: int(np.isfinite(a).sum()) for k, a in reference.alarms(groups[2]).items()}
     result = {"cars": cars, "healthy": healthy, "spread": spread, "false_alarms": false_alarms, "faults": {}}
-    for i, kind in enumerate(KINDS):
+    for i, kind in enumerate(kinds):
         part = pick(log, slice(3 * healthy + i * cars, 3 * healthy + (i + 1) * cars))
         result["faults"][kind] = summary(kind, reference.alarms(part), part, cars)
     return result
@@ -119,6 +119,26 @@ def summary(kind: str, alarms: dict[str, np.ndarray], log: dict[str, np.ndarray]
         "values": rows,
         "trim_above_10_percent_s": round(float(np.median(rule))) if np.isfinite(np.median(rule)) else None,
     }
+
+
+ASSUMPTIONS = {
+    "as above, with fewer cars": {},
+    "other drivers, weather and cars": {"seed": 1},
+    "cars of a model differ half as much": {"spread": 0.5},
+    "cars of a model differ twice as much": {"spread": 2.0},
+    "no petrol vapour from the tank": {"car": Car(purge=0.0)},
+    "twice the vapour": {"car": Car(purge=0.10)},
+    "long term trim learns four times slower": {"car": Car(learning=160.0)},
+}
+
+
+def assumptions(cars: int = 30, healthy: int = 40) -> dict:
+    """The drift of the air flow sensor again, with other assumptions about the cars. Size of the error at the alarm."""
+    out = {}
+    for name_, change in ASSUMPTIONS.items():
+        found = race(cars, healthy, kinds=("maf",), **change)["faults"]["maf"]
+        out[name_] = {k: found["values"][k]["fault_then"] for k in ("balance", "trim", "ltft", "stft", "load", "maf")}
+    return out
 
 
 PARTS = (0.05, 0.1, 0.15, 0.2, 0.3, 0.4, 0.5, 0.65, 0.8, 1.0)

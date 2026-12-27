@@ -54,6 +54,7 @@ class Car:
     torque: float = 178.0  # Nm at the pistons at 100 kPa
     thermostat: float = 89.0  # degrees C
     purge: float = 0.05  # largest part of the fuel that comes as vapour from the tank
+    learning: float = 40.0  # s, how slowly the long term trim takes over what the short term trim found
 
 
 @dataclass(frozen=True)
@@ -217,7 +218,7 @@ def drive(faults: list[Fault], seed: int = 0, spread: float = 1.0, car: Car | No
         rich_before = rich
         stft = np.where(closed, np.clip(stft + step, -25, 25), 0)
         learning = closed & (ect_read > 65)
-        ltft = np.where(learning, np.clip(ltft + stft * DT / 40, -25, 25), ltft)
+        ltft = np.where(learning, np.clip(ltft + stft * DT / car.learning, -25, 25), ltft)
 
         fuel_heat = np.where(overrun, 0, fuel) * 44  # kW
         heating = 0.28 * fuel_heat + 1.2 * cold
