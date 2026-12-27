@@ -65,7 +65,7 @@ def test_a_tester_rounds_to_the_step_and_stops_at_the_ends():
 def test_supported_values_published_example():
     """BE 1F A8 13 is the example of the encyclopaedias for the answer to PID 00."""
     found = supported(bytes.fromhex("BE1FA813"))
-    assert [f"{n:02X}" for n in found] == "01 03 04 05 06 07 0C 0D 0E 0F 10 11 13 15 1C 1F 20".split()
+    assert " ".join(f"{n:02X}" for n in found) == "01 03 04 05 06 07 0C 0D 0E 0F 10 11 13 15 1C 1F 20"
     assert supported(bytes.fromhex("80000001"), 0x20) == [0x21, 0x40]
 
 
