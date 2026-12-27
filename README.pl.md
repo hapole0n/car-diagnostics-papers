@@ -45,7 +45,7 @@ Poza tym repozytorium, ale na ten sam temat:
 | Obliczone obciążenie silnika | 04 | 13,8 % | 40 |
 | **Przepływ powietrza, sam czujnik** | 10 | **15,6 %** | 37 |
 
-*Mediany. Korekta krótkoterminowa dała alarm w 15 z 40 aut, pozostałe dziewięć parametrów łącznie trzy alarmy.*
+*Mediany. Korekta krótkoterminowa dała alarm w 15 z 40 aut, pozostałe dziewięć parametrów łącznie trzy alarmy. Prosta reguła, która nie potrzebuje sprawnych aut, czyli obie korekty razem powyżej 10 %, zadziałała przy błędzie 9,6 %.*
 
 ![Powietrze płynie przez czujnik do silnika. Czujnik pokazuje coraz mniej, sterownik dodaje paliwa, mieszanka pozostaje poprawna i tylko korekta paliwa pokazuje usterkę](docs/assets/loop.gif)
 
@@ -160,10 +160,14 @@ results.json   wszystkie liczby z tej strony
 
 ## O autorze i repozytorium
 
+<img src="docs/assets/prive_2023.webp" width="420" alt="Członkowie koła PRIvE w żółtych koszulkach przy czarnym Fordzie z otwartą maską, na targach motoryzacyjnych">
+
+*Koło naukowe PRIvE na targach motoryzacyjnych w 2023 roku. Zdjęcie: PRIvE, WEiI Politechnika Lubelska.*
+
 Od października 2022 do października 2026 naprawiałem i diagnozowałem w Lublinie elektronikę samochodową, w niepełnym wymiarze. Od października 2024 prowadzę na Politechnice Lubelskiej koło naukowe PRIvE, gdzie uczę też diagnostyki samochodowej. Trzy teksty powstały w czasie studiów. Symulacja, rysunki i uwagi są z grudnia 2026.
 
 Pliki w `coursework/` trafiły do gita w grudniu 2026, każdy commit ma datę zapisaną w swoim pliku źródłowym. Czego w nich nie ma (adres e-mail, nazwiska prowadzących, logo, cudze rysunki), mówią opisy commitów. Cała reszta ma datę dnia, w którym powstała.
 
-Kod: [MIT](LICENSE). Prawa do tekstów i zdjęć mają ich autorzy: wolno je czytać, linkować i cytować z nazwiskami.
+Kod: [MIT](LICENSE). Prawa do tekstów i zdjęć mają ich autorzy: teksty wolno czytać, linkować i cytować z nazwiskami.
 
 Kontakt: mail@kropyva.com

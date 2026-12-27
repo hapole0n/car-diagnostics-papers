@@ -45,7 +45,7 @@ The [reading list](reading-list.md) says what the texts are based on and which e
 | Calculated engine load | 04 | 13.8 % | 40 |
 | **Air flow, the sensor itself** | 10 | **15.6 %** | 37 |
 
-*Medians. The short term trim raised an alarm in 15 of the 40 cars, the other nine values three alarms altogether.*
+*Medians. The short term trim raised an alarm in 15 of the 40 cars, the other nine values three alarms altogether. A rule of thumb that needs no healthy cars, both trims together above 10 %, comes at an error of 9.6 %.*
 
 ![Air flows through a sensor into an engine. The sensor reads less and less, the control unit adds fuel, the mixture stays right and only the fuel trim shows the drift](docs/assets/loop.gif)
 
@@ -160,10 +160,14 @@ results.json   every number of this page
 
 ## About
 
+<img src="docs/assets/prive_2023.webp" width="420" alt="Members of the student group PRIvE in yellow shirts at a black Ford with an open hood, at a car fair">
+
+*The student group PRIvE at a car fair in 2023. Photo: PRIvE, WEiI Politechnika Lubelska.*
+
 I repaired and diagnosed car electronics part-time in Lublin from October 2022 to October 2026, and since October 2024 I lead the student research group PRIvE at Lublin University of Technology, where I also teach car diagnostics. The three texts were written during my studies. The simulation, the drawings and the notes are from December 2026.
 
 The files in `coursework/` were put into git in December 2026, each commit carries the date that is stored inside its original file. What is missing there (an e-mail address, names of lecturers, a logo, pictures of others) is named in the commit messages. Everything else carries the day on which it was written.
 
-Code: [MIT](LICENSE). The texts and photos stay with their authors: you may read, link and quote them with the names.
+Code: [MIT](LICENSE). The texts and photos stay with their authors: you may read, link and quote the texts with the names.
 
 Contact: mail@kropyva.com

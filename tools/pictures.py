@@ -307,6 +307,19 @@ def photos() -> None:
     print("photo_workshop", (s.w * 2, s.h * 2), f"{path.stat().st_size / 1000:.0f} kB")
 
 
+def prive() -> None:
+    """The student group at a car fair, photo of the faculty."""
+    s = Ostry(330, 288)
+    c = s.window(
+        8, 8, 314, 272, "car_fair_2023.jpg", "camera_photo", status=["Photo: PRIvE, WEiI Politechnika Lubelska"]
+    )
+    photo = Image.open(ROOT / "docs" / "photos" / "prive_car_fair_2023.webp")
+    s.foto(Box(c.x + 5, c.y + 2, 296, 221), kadr(photo, 296, 221))
+    path = OUT / "prive_2023.webp"
+    Image.fromarray(s.gotowa()).save(path, quality=90, method=6)
+    print("prive_2023", (s.w * 2, s.h * 2), f"{path.stat().st_size / 1000:.0f} kB")
+
+
 # charts ---------------------------------------------------------------------------------------------------------------
 def charts() -> None:
     old = {k: RESULTS[k]["faults"]["maf"]["sizes"] for k in ("old_other_cars", "old_same_car")}
@@ -363,7 +376,7 @@ def charts() -> None:
     print("pattern", okno(fig, OUT / "pattern.png", "sensor_or_hose.csv", "chart", status=status))
 
 
-PICTURES = {f.__name__: f for f in (parameters, levels, sensors, cards, photos, charts)}
+PICTURES = {f.__name__: f for f in (parameters, levels, sensors, cards, photos, prive, charts)}
 
 if __name__ == "__main__":
     main(PICTURES)

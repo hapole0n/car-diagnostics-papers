@@ -8,6 +8,8 @@ from pathlib import Path
 
 import pytest
 
+from obd_read.engine import FULL, Fault
+
 ROOT = Path(__file__).parents[1]
 RESULTS = json.loads((ROOT / "results.json").read_text(encoding="utf-8"))
 GROWING = RESULTS["growing"]["faults"]
@@ -40,6 +42,8 @@ def test_table_of_the_growing_fault(name):
         assert row.endswith(f"| {values[key]['shown_in']} |")
     assert round(100 * values["trim"]["fault_then"]) == 9
     assert round(100 * values["maf"]["fault_then"]) == 16
+    thumb = Fault("maf", FULL["maf"]).at(GROWING["maf"]["trim_above_10_percent_s"])
+    assert f"{100 * thumb:.1f} %.*" in text
     others = [v["shown_in"] for k, v in values.items() if k not in (*order, "stft")]
     assert (values["stft"]["shown_in"], len(others), sum(others)) == (15, 9, 3)
 
