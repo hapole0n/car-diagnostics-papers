@@ -26,12 +26,16 @@ Prezentacja, Oleh Kropyva
 - Element przepuszcza prąd tylko w jednym kierunku (polaryzacja przewodzenia).
 - W kierunku zaporowym prąd nie płynie (izolator).
 
+> **Uwaga, grudzień 2026.** Prawie nie płynie. Zostaje mały prąd wsteczny, a powyżej napięcia przebicia dioda przewodzi także w tym kierunku. Tak pracuje dioda Zenera, którą ten slajd pokazywał na rysunku.
+
 **Główne zastosowanie, prostownik:**
 
 - Zamiana prądu przemiennego (AC) na prąd stały (DC).
 - Niezbędny element każdego zasilacza i ładowarki.
 
 **Mostek Graetza:** układ 4 diod wykorzystujący obie połówki napięcia przemiennego (najefektywniejsze prostowanie).
+
+> **Uwaga, grudzień 2026.** Mostek wykorzystuje obie połówki, ale prąd zawsze płynie przez dwie diody. Przy 5 V na wyjściu i 0,7 V na każdej diodzie ginie w nich 1,4 z 6,4 V, czyli 22 %. Dlatego przy niskich napięciach diody zastępuje się tranzystorami (prostownik synchroniczny).
 
 ## 4. Tranzystory: rodzaje i zastosowanie
 
@@ -46,6 +50,8 @@ Prezentacja, Oleh Kropyva
 
 - Sterowane napięciem (polem elektrycznym).
 - Zastosowanie: procesory, pamięci, elektronika cyfrowa.
+
+> **Uwaga, grudzień 2026.** Brakuje tu tranzystorów MOSFET mocy. W samochodzie to one włączają żarówki, silniczki i wtryskiwacze.
 
 **Tryby pracy:**
 
@@ -87,6 +93,10 @@ Prezentacja, Oleh Kropyva
 - Wypiera tradycyjne tyrystory w większości zastosowań.
 - Kluczowy element w samochodach elektrycznych (falowniki), pociągach i OZE (fotowoltaika, wiatraki).
 
+> **Uwaga, grudzień 2026.** W falownikach nowych samochodów elektrycznych coraz częściej są tranzystory MOSFET z węglika krzemu (SiC) zamiast IGBT. Zdania o wypieraniu tyrystorów slajd nie popiera źródłem.
+
 **Tradycyjne tyrystory i triaki:**
 
 - Obecnie stosowane głównie w systemach o najwyższych mocach (energetyka zawodowa) lub w prostym sprzęcie AGD.
+
+> **Uwaga, grudzień 2026.** Na slajdach nie było żadnych źródeł.

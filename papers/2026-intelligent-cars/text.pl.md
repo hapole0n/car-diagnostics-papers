@@ -119,6 +119,8 @@ Systemy ADAS tworzą pomost między klasycznym pojazdem a pełną automatyzacją
 
 ADAS nie jest tylko zestawem funkcji komfortu. W coraz większym stopniu staje się wymaganiem bezpieczeństwa. W Unii Europejskiej ogólne rozporządzenie dotyczące bezpieczeństwa pojazdów wprowadza obowiązkowe technologie, takie jak inteligentne wspomaganie prędkości, wykrywanie cofania, rejestrator danych zdarzenia i inne systemy bezpieczeństwa w nowych typach pojazdów [11]. W Stanach Zjednoczonych NHTSA sfinalizowała przepis wymagający automatycznego hamowania awaryjnego, w tym wykrywania pieszych, w nowych samochodach osobowych i lekkich ciężarówkach do września 2029 r. [26].
 
+> **Uwaga, grudzień 2026.** Od 7 lipca 2024 roku wymagania unijne dotyczą wszystkich nowo rejestrowanych samochodów, a nie tylko nowych typów.
+
 Sterowanie inteligentnym pojazdem obejmuje pętle podłużne i poprzeczne. Sterowanie podłużne reguluje prędkość, przyspieszenie i hamowanie, natomiast sterowanie poprzeczne odpowiada za tor jazdy, kąt skrętu i utrzymanie pasa. Warstwa planowania wyznacza trajektorię, a warstwa kontroli przekształca ją w sygnały do układów wykonawczych. W pojazdach drive-by-wire mechaniczne połączenie kierowcy z elementem wykonawczym jest wspierane lub zastępowane przez elektronikę, co zwiększa znaczenie redundancji, testów i norm bezpieczeństwa funkcjonalnego.
 
 Jednym z problemów ADAS jest interakcja z człowiekiem. System częściowej automatyzacji może paradoksalnie zwiększyć ryzyko, jeżeli kierowca przestaje monitorować drogę, a system nie jest zaprojektowany do samodzielnego poradzenia sobie z sytuacją graniczną. Z tego powodu organizacje takie jak Euro NCAP i IIHS oceniają nie tylko skuteczność wspomagania, ale także zabezpieczenia przed nadużyciem, monitorowanie kierowcy i procedury awaryjne [8; 15]. Inteligentny samochód musi więc być projektowany jako układ człowiek-maszyna, a nie jako zamknięty algorytm.
@@ -167,6 +169,8 @@ W inteligentnym samochodzie diagnostyka jest równie ważna jak percepcja otocze
 
 Słupski i Goleman [31] zwracają uwagę, że diagnostyka techniczna jest kluczowa zarówno dla napraw wykonywanych przez człowieka, jak i dla projektowania systemów samodiagnozy. Wybór właściwych parametrów eksploatacyjnych decyduje o tym, czy poszukiwanie usterki jest skuteczne. W praktyce samochodowej szczególnie trudne są usterki sporadyczne, zależne od temperatury, wilgoci, obciążenia elektrycznego lub stanu komunikacji między modułami. Odczyt samego kodu błędu może być niewystarczający, jeśli nie wiadomo, jakie parametry porównać i w jakich warunkach wykonać pomiar. Dostęp przez złącze OBD i tester serwisowy, widoczny na rysunku 2, stanowi punkt wyjścia do takiej analizy.
 
+> **Uwaga, grudzień 2026.** Symulacja z tego repozytorium pokazuje taki przypadek. Przepływomierz, który zaniża, i nieszczelny dolot dają ten sam objaw: sterownik dodaje paliwa. Różnicę widać dopiero po zmianie warunków. Na biegu jałowym korekty wynoszą 25 % i 33 %, przy dużym przepływie powietrza 24 % i 2 %.
+
 **Rysunek 2. Diagnostyka pojazdu przez złącze OBD i tester serwisowy.**
 
 *Źródło: opracowanie własne autorów.*
@@ -194,6 +198,8 @@ Podstawową normą dotyczącą cyberbezpieczeństwa pojazdów jest ISO/SAE 21434
 Cyberbezpieczeństwo pojazdu nie polega tylko na szyfrowaniu. Obejmuje separację domen, bezpieczny rozruch, podpisy cyfrowe aktualizacji, uwierzytelnianie komunikatów, monitoring anomalii, segmentację sieci, ochronę kluczy, procedury reagowania na incydenty i bezpieczne wycofywanie funkcji. Kifor i Popescu [18] wskazują, że szybki wzrost liczby publikacji o automotive cybersecurity wynika z rosnącej złożoności systemów cyberfizycznych, rozszerzającej się powierzchni ataku, integracji AI i wymagań regulacyjnych.
 
 Niezależnie od cyberbezpieczeństwa istnieje obszar bezpieczeństwa funkcjonalnego. ISO 26262 dotyczy zagrożeń wynikających z awarii systemów elektrycznych i elektronicznych, natomiast ISO 21448 SOTIF dotyczy bezpieczeństwa zamierzonej funkcji, czyli ryzyka wynikającego z ograniczeń funkcji nawet wtedy, gdy nie ma klasycznej awarii [17]. Przykład SOTIF to sytuacja, w której kamera działa poprawnie technicznie, ale algorytm nie rozpoznaje nietypowego oznakowania lub pieszy jest częściowo zasłonięty. Dla pojazdów inteligentnych oba podejścia są komplementarne: trzeba zapobiegać awariom, ale także rozpoznawać ograniczenia poprawnie działających algorytmów.
+
+> **Uwaga, grudzień 2026.** Pozycja [17] to ISO 21448. Norma ISO 26262 nie ma w bibliografii własnego wpisu.
 
 Walidacja inteligentnego samochodu jest jednym z największych wyzwań. Nie da się przetestować wszystkich możliwych scenariuszy drogowych wyłącznie przez jazdę po drogach publicznych. Potrzebne są testy symulacyjne, testy na torach, analiza danych flotowych, scenariusze krytyczne, formalne wymagania bezpieczeństwa i procedury monitorowania po wdrożeniu. Dodatkowo modele AI mogą ulegać zmianom po aktualizacjach, co wymaga kontroli wersji, regresji testów i dokumentacji. Inteligentny samochód nie jest produktem zamkniętym w dniu sprzedaży; jest systemem rozwijanym przez cały cykl życia.
 
@@ -224,7 +230,11 @@ Prawo dotyczące inteligentnych samochodów rozwija się wolniej niż technologi
 
 Nowy wymiar wprowadza EU AI Act, czyli rozporządzenie 2024/1689 ustanawiające harmonizowane zasady dotyczące sztucznej inteligencji. Akt opiera się na podejściu ryzyka i obejmuje systemy wysokiego ryzyka, w tym AI stosowaną jako komponent bezpieczeństwa w obszarach krytycznych, takich jak transport [12; 10]. Dla inteligentnych samochodów oznacza to konieczność zarządzania ryzykiem, jakości danych, dokumentacji technicznej, nadzoru człowieka, odporności i monitorowania po wdrożeniu. Prawo AI nie zastępuje homologacji pojazdów, ale uzupełnia ją w zakresie algorytmów i danych.
 
+> **Uwaga, grudzień 2026.** Dokładniej: do pojazdów z homologacją (rozporządzenie 2019/2144) akt o AI stosuje się wprost tylko w małej części, zob. art. 2 ust. 2 i załącznik I, sekcja B. Wymagania dla systemów wysokiego ryzyka mają trafić do nich przez przepisy o homologacji.
+
 Jednym z najtrudniejszych problemów jest odpowiedzialność. W pojeździe poziomu 2 odpowiedzialność za nadzór ponosi kierowca, nawet jeśli system wykonuje część zadań. W pojeździe poziomu 3 odpowiedzialność przesuwa się częściowo na producenta w czasie, gdy system działa w ODD. W poziomie 4 pasażer może w ogóle nie być kierowcą. W razie wypadku pojawiają się pytania o winę: czy zawinił użytkownik, producent pojazdu, dostawca czujnika, dostawca mapy, twórca oprogramowania, operator floty, infrastruktura czy serwis? Odpowiedź wymaga rejestracji danych, audytu oprogramowania i jasnych procedur prawnych.
+
+> **Uwaga, grudzień 2026.** Ten akapit nie ma źródeł. Kto odpowiada za wypadek na poziomie 3, zależy od prawa danego kraju.
 
 Etyka autonomicznych pojazdów bywa sprowadzana do tzw. dylematów wagonika, ale w praktyce ważniejsze są bardziej codzienne kwestie: czy system równo rozpoznaje pieszych o różnym wyglądzie, czy nie faworyzuje płynności ruchu kosztem niechronionych uczestników, jak wyjaśnia decyzje, jak chroni prywatność, czy nie zachęca do większej liczby podróży samochodem oraz jak wpływa na pracę kierowców zawodowych. Badanie Moral Machine pokazało, że preferencje moralne dotyczące decyzji pojazdów autonomicznych różnią się między kulturami [2]. Wniosek nie jest taki, że samochód ma rozwiązywać filozoficzne eksperymenty, lecz że społeczna akceptacja wymaga przejrzystości, debaty i regulacji.
 
@@ -237,6 +247,8 @@ Rynek inteligentnych samochodów jest zróżnicowany. Niektóre firmy koncentruj
 Tesla jest najbardziej rozpoznawalnym przykładem strategii opartej na masowej flocie pojazdów konsumenckich i podejściu wizyjnym. Funkcja Full Self-Driving (Supervised) może wykonywać wiele manewrów pod nadzorem, ale producent podkreśla, że kierowca musi pozostawać odpowiedzialny i gotowy do interwencji [35]. Jest to więc przykład zaawansowanego ADAS poziomu 2, a nie pełnej autonomii konsumenckiej. Waymo reprezentuje inną strategię: poziom 4 w ograniczonych geograficznie obszarach, z usługą przewozu pasażerów bez kierowcy w wybranych miastach. Badanie [19] analizujące 56,7 mln mil jazdy bez kierowcy (rider-only) wskazuje statystycznie istotne redukcje wybranych kategorii zdarzeń w porównaniu z wynikami ludzi za kierownicą, przy czym wyniki należy interpretować w kontekście konkretnych miast, typów dróg i ODD.
 
 Mercedes-Benz i BMW pokazują drogę producentów premium do poziomu 3. Mercedes DRIVE PILOT jest certyfikowany jako system SAE Level 3 w określonych warunkach, m.in. w wybranych jurysdykcjach USA i w Niemczech [21; 20]. BMW informowało w 2024 r. o połączeniu funkcji Level 2 Highway Assistant i Level 3 Personal Pilot L3 w BMW serii 7, co pokazuje trend współistnienia różnych poziomów automatyzacji w jednym pojeździe [3].
+
+> **Uwaga, grudzień 2026.** To stan z maja 2026 roku. Oferta systemów poziomu 3 szybko się zmienia i nie została teraz sprawdzona ponownie.
 
 Toyota rozwija zarówno systemy bezpieczeństwa Toyota Safety Sense, jak i koncepcję Guardian, w której automatyka działa jako zabezpieczenie wspierające kierowcę, oraz Chauffeur jako badawczy kierunek wyższej autonomii [37; 36]. NVIDIA i Mobileye są przykładami dostawców technologii. NVIDIA dostarcza platformy obliczeniowe i referencyjne architektury sensorów, natomiast Mobileye rozwija SuperVision i Chauffeur jako skalowalne rozwiązania ADAS i autonomii [27; 23].
 
@@ -289,6 +301,8 @@ Największe wyzwania technologiczne to odporna percepcja w trudnych warunkach, w
 W perspektywie kierunku Inżynierskie zastosowania informatyki w elektrotechnice inteligentny samochód jest szczególnie wartościowym tematem, ponieważ łączy programowanie, sztuczną inteligencję, elektronikę, elektrotechnikę, energetykę pojazdów, systemy pomiarowe i diagnostykę. Przyszłość tej dziedziny będzie należała do inżynierów, którzy potrafią myśleć jednocześnie o algorytmie, czujniku, zasilaniu, komunikacji, normie bezpieczeństwa i rzeczywistym użytkowniku drogi.
 
 ## Bibliografia
+
+> **Uwaga, grudzień 2026.** Spis jest taki jak w oryginale. Pozycja [25] nie jest cytowana w tekście, w [32] numer rekordu w linku jest inny niż numer rekordu książki (34833), a link w [33] prowadzi do listy rozdziałów, nie do rozdziału. Więcej na [liście źródeł](../../reading-list.pl.md).
 
 [1] 5G Automotive Association. (n.d.). 5G-V2X onward. Pobrano 31 maja 2026 r. z https://5gaa.org/5g-technology/
 
