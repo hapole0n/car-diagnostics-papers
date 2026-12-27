@@ -36,7 +36,7 @@ def main() -> int:
     found = check(TEXT.read_text(encoding="utf-8"))
     entries = found.pop("entries_text")
     for key, value in found.items():
-        print(f"{key}: {len(value) if isinstance(value, list) else value} {value if isinstance(value, list) else ''}".rstrip())
+        print(f"{key}: {len(value)} {value}" if isinstance(value, list) else f"{key}: {value}")
     for number in found["never_cited"]:
         print(f"  [{number}] {entries[number][:90]}")
     return 0
