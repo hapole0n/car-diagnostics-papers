@@ -1,0 +1,838 @@
+{
+ "note": "All of this is simulated. Times are seconds of a drive of 1200 s, a growing fault begins at 300 s.",
+ "full_fault": {
+  "maf": 0.2,
+  "leak": 0.5,
+  "ect": 25.0,
+  "map": 12.0,
+  "o2": 0.35
+ },
+ "averaging": [
+  {
+   "n": 1,
+   "random": 0.1607,
+   "drift": 0.9978
+  },
+  {
+   "n": 10,
+   "random": 0.0496,
+   "drift": 0.9991
+  },
+  {
+   "n": 100,
+   "random": 0.0158,
+   "drift": 0.9998
+  },
+  {
+   "n": 1000,
+   "random": 0.005,
+   "drift": 1.0001
+  }
+ ],
+ "pattern": {
+  "none": {
+   "idle": -0.5,
+   "much_air": -1.2
+  },
+  "maf": {
+   "idle": 25.0,
+   "much_air": 23.8
+  },
+  "leak": {
+   "idle": 33.0,
+   "much_air": 2.4
+  }
+ },
+ "growing": {
+  "cars": 40,
+  "healthy": 60,
+  "spread": 1.0,
+  "false_alarms": {
+   "load": 0,
+   "ect": 0,
+   "stft": 0,
+   "ltft": 1,
+   "map": 0,
+   "rpm": 1,
+   "speed": 0,
+   "timing": 0,
+   "iat": 1,
+   "maf": 0,
+   "throttle": 5,
+   "o2": 0,
+   "voltage": 0,
+   "trim": 1,
+   "balance": 1
+  },
+  "faults": {
+   "maf": {
+    "cars": 40,
+    "order": [
+     "balance",
+     "trim",
+     "ltft",
+     "load",
+     "maf"
+    ],
+    "values": {
+     "load": {
+      "shown_in": 40,
+      "median_s": 923,
+      "fault_then": 0.1384,
+      "first_in": 0
+     },
+     "ect": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "stft": {
+      "shown_in": 15,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "ltft": {
+      "shown_in": 40,
+      "median_s": 720,
+      "fault_then": 0.0934,
+      "first_in": 7
+     },
+     "map": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "rpm": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "speed": {
+      "shown_in": 1,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 1
+     },
+     "timing": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "iat": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "maf": {
+      "shown_in": 37,
+      "median_s": 1004,
+      "fault_then": 0.1564,
+      "first_in": 0
+     },
+     "throttle": {
+      "shown_in": 2,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "o2": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "voltage": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "trim": {
+      "shown_in": 40,
+      "median_s": 716,
+      "fault_then": 0.0923,
+      "first_in": 4
+     },
+     "balance": {
+      "shown_in": 40,
+      "median_s": 674,
+      "fault_then": 0.0832,
+      "first_in": 28
+     }
+    },
+    "trim_above_10_percent_s": 730
+   },
+   "leak": {
+    "cars": 40,
+    "order": [
+     "stft",
+     "balance",
+     "trim",
+     "throttle",
+     "load",
+     "ltft",
+     "o2"
+    ],
+    "values": {
+     "load": {
+      "shown_in": 40,
+      "median_s": 1000,
+      "fault_then": 0.3886,
+      "first_in": 0
+     },
+     "ect": {
+      "shown_in": 1,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 1
+     },
+     "stft": {
+      "shown_in": 40,
+      "median_s": 981,
+      "fault_then": 0.3783,
+      "first_in": 13
+     },
+     "ltft": {
+      "shown_in": 40,
+      "median_s": 1010,
+      "fault_then": 0.3944,
+      "first_in": 0
+     },
+     "map": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "rpm": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "speed": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "timing": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "iat": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "maf": {
+      "shown_in": 13,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "throttle": {
+      "shown_in": 40,
+      "median_s": 999,
+      "fault_then": 0.3883,
+      "first_in": 1
+     },
+     "o2": {
+      "shown_in": 37,
+      "median_s": 1040,
+      "fault_then": 0.4108,
+      "first_in": 11
+     },
+     "voltage": {
+      "shown_in": 1,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 1
+     },
+     "trim": {
+      "shown_in": 40,
+      "median_s": 990,
+      "fault_then": 0.3833,
+      "first_in": 4
+     },
+     "balance": {
+      "shown_in": 40,
+      "median_s": 986,
+      "fault_then": 0.3811,
+      "first_in": 13
+     }
+    },
+    "trim_above_10_percent_s": 992
+   },
+   "ect": {
+    "cars": 40,
+    "order": [
+     "ect"
+    ],
+    "values": {
+     "load": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "ect": {
+      "shown_in": 40,
+      "median_s": 486,
+      "fault_then": 5.1528,
+      "first_in": 37
+     },
+     "stft": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "ltft": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "map": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "rpm": {
+      "shown_in": 1,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "speed": {
+      "shown_in": 1,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "timing": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "iat": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "maf": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "throttle": {
+      "shown_in": 3,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 2
+     },
+     "o2": {
+      "shown_in": 1,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 1
+     },
+     "voltage": {
+      "shown_in": 1,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "trim": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "balance": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     }
+    },
+    "trim_above_10_percent_s": null
+   },
+   "map": {
+    "cars": 40,
+    "order": [
+     "balance",
+     "map"
+    ],
+    "values": {
+     "load": {
+      "shown_in": 1,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "ect": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "stft": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "ltft": {
+      "shown_in": 1,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 1
+     },
+     "map": {
+      "shown_in": 40,
+      "median_s": 877,
+      "fault_then": 7.6933,
+      "first_in": 0
+     },
+     "rpm": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "speed": {
+      "shown_in": 1,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "timing": {
+      "shown_in": 1,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 1
+     },
+     "iat": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "maf": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "throttle": {
+      "shown_in": 1,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "o2": {
+      "shown_in": 1,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 1
+     },
+     "voltage": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "trim": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "balance": {
+      "shown_in": 40,
+      "median_s": 538,
+      "fault_then": 3.1733,
+      "first_in": 37
+     }
+    },
+    "trim_above_10_percent_s": null
+   },
+   "o2": {
+    "cars": 40,
+    "order": [],
+    "values": {
+     "load": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "ect": {
+      "shown_in": 1,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 1
+     },
+     "stft": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "ltft": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "map": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "rpm": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "speed": {
+      "shown_in": 1,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 1
+     },
+     "timing": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "iat": {
+      "shown_in": 1,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 1
+     },
+     "maf": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "throttle": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "o2": {
+      "shown_in": 13,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 12
+     },
+     "voltage": {
+      "shown_in": 1,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "trim": {
+      "shown_in": 0,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 0
+     },
+     "balance": {
+      "shown_in": 2,
+      "median_s": null,
+      "fault_then": null,
+      "first_in": 1
+     }
+    },
+    "trim_above_10_percent_s": null
+   }
+  }
+ },
+ "old_other_cars": {
+  "cars": 12,
+  "healthy": 60,
+  "spread": 1.0,
+  "faults": {
+   "maf": {
+    "order": [
+     "trim",
+     "balance",
+     "ltft",
+     "load",
+     "maf",
+     "timing"
+    ],
+    "sizes": {
+     "load": 0.1043,
+     "ect": null,
+     "stft": null,
+     "ltft": 0.0686,
+     "map": null,
+     "rpm": null,
+     "speed": null,
+     "timing": 0.145,
+     "iat": null,
+     "maf": 0.1429,
+     "throttle": null,
+     "o2": null,
+     "voltage": null,
+     "trim": 0.0675,
+     "balance": 0.0675
+    }
+   },
+   "leak": {
+    "order": [
+     "stft",
+     "trim",
+     "balance",
+     "load",
+     "ltft",
+     "o2",
+     "throttle",
+     "maf"
+    ],
+    "sizes": {
+     "load": 0.2781,
+     "ect": null,
+     "stft": 0.1333,
+     "ltft": 0.2841,
+     "map": null,
+     "rpm": null,
+     "speed": null,
+     "timing": null,
+     "iat": null,
+     "maf": 0.4625,
+     "throttle": 0.4143,
+     "o2": 0.3531,
+     "voltage": null,
+     "trim": 0.22,
+     "balance": 0.275
+    }
+   },
+   "ect": {
+    "order": [
+     "ect",
+     "stft"
+    ],
+    "sizes": {
+     "load": null,
+     "ect": 1.6071,
+     "stft": 18.125,
+     "ltft": null,
+     "map": null,
+     "rpm": null,
+     "speed": null,
+     "timing": null,
+     "iat": null,
+     "maf": null,
+     "throttle": null,
+     "o2": null,
+     "voltage": null,
+     "trim": null,
+     "balance": null
+    }
+   },
+   "map": {
+    "order": [
+     "balance",
+     "map"
+    ],
+    "sizes": {
+     "load": null,
+     "ect": null,
+     "stft": null,
+     "ltft": null,
+     "map": 2.0571,
+     "rpm": null,
+     "speed": null,
+     "timing": null,
+     "iat": null,
+     "maf": null,
+     "throttle": null,
+     "o2": null,
+     "voltage": null,
+     "trim": null,
+     "balance": 1.9
+    }
+   },
+   "o2": {
+    "order": [],
+    "sizes": {
+     "load": null,
+     "ect": null,
+     "stft": null,
+     "ltft": null,
+     "map": null,
+     "rpm": null,
+     "speed": null,
+     "timing": null,
+     "iat": null,
+     "maf": null,
+     "throttle": null,
+     "o2": null,
+     "voltage": null,
+     "trim": null,
+     "balance": null
+    }
+   }
+  }
+ },
+ "old_same_car": {
+  "cars": 12,
+  "healthy": 60,
+  "spread": 0.0,
+  "faults": {
+   "maf": {
+    "order": [
+     "balance",
+     "ltft",
+     "trim",
+     "load",
+     "timing",
+     "maf"
+    ],
+    "sizes": {
+     "load": 0.0533,
+     "ect": null,
+     "stft": null,
+     "ltft": 0.015,
+     "map": null,
+     "rpm": null,
+     "speed": null,
+     "timing": 0.0633,
+     "iat": null,
+     "maf": 0.1086,
+     "throttle": null,
+     "o2": null,
+     "voltage": null,
+     "trim": 0.015,
+     "balance": 0.01
+    }
+   },
+   "leak": {
+    "order": [
+     "trim",
+     "ltft",
+     "balance",
+     "stft",
+     "load",
+     "o2",
+     "maf",
+     "throttle",
+     "timing"
+    ],
+    "sizes": {
+     "load": 0.1667,
+     "ect": null,
+     "stft": 0.0714,
+     "ltft": 0.0417,
+     "map": null,
+     "rpm": null,
+     "speed": null,
+     "timing": 0.475,
+     "iat": null,
+     "maf": 0.4,
+     "throttle": 0.425,
+     "o2": 0.2781,
+     "voltage": null,
+     "trim": 0.0375,
+     "balance": 0.0417
+    }
+   },
+   "ect": {
+    "order": [
+     "ect",
+     "stft",
+     "trim"
+    ],
+    "sizes": {
+     "load": null,
+     "ect": 1.25,
+     "stft": 11.6667,
+     "ltft": null,
+     "map": null,
+     "rpm": null,
+     "speed": null,
+     "timing": null,
+     "iat": null,
+     "maf": null,
+     "throttle": null,
+     "o2": null,
+     "voltage": null,
+     "trim": 13.125,
+     "balance": null
+    }
+   },
+   "map": {
+    "order": [
+     "balance",
+     "map"
+    ],
+    "sizes": {
+     "load": null,
+     "ect": null,
+     "stft": null,
+     "ltft": null,
+     "map": 0.9,
+     "rpm": null,
+     "speed": null,
+     "timing": null,
+     "iat": null,
+     "maf": null,
+     "throttle": null,
+     "o2": null,
+     "voltage": null,
+     "trim": null,
+     "balance": 0.6
+    }
+   },
+   "o2": {
+    "order": [
+     "o2",
+     "ltft",
+     "trim"
+    ],
+    "sizes": {
+     "load": null,
+     "ect": null,
+     "stft": null,
+     "ltft": 0.2567,
+     "map": null,
+     "rpm": null,
+     "speed": null,
+     "timing": null,
+     "iat": null,
+     "maf": null,
+     "throttle": null,
+     "o2": 0.105,
+     "voltage": null,
+     "trim": 0.2725,
+     "balance": null
+    }
+   }
+  }
+ }
+}
