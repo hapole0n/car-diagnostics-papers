@@ -4,88 +4,89 @@ Prezentacja, Oleh Kropyva
 
 ## 1. Czym są półprzewodniki?
 
-**Definicja:** 1️⃣ Materiały, których przewodnictwo elektryczne mieści się między przewodnikami (np. miedź) a izolatorami (np. szkło) zwane są półprzewodnikami.
+**Definicja:** materiały, których przewodnictwo elektryczne mieści się między przewodnictwem przewodników (np. miedzi) a izolatorów (np. szkła), nazywamy półprzewodnikami.
 
-**Typy:** 2️⃣ Wyróżniamy półprzewodniki czyste (samoistne, bez domieszek) oraz domieszkowane.
+**Typy:** wyróżniamy półprzewodniki czyste (samoistne, bez domieszek) oraz domieszkowane.
 
-**Domieszkowanie typu N (negative):** 3️⃣ Dodanie domieszek powoduje, że nośnikami prądu stają się elektrony (ładunek ujemny).
+**Domieszkowanie typu N (negative):** dodanie domieszek powoduje, że nośnikami prądu stają się elektrony (ładunek ujemny).
 
-**Domieszkowanie typu P (positive):** 4️⃣ Dodanie domieszek powoduje powstawanie "dziur" (brak elektronów), które stają się nośnikami prądu (ładunek dodatni).
+**Domieszkowanie typu P (positive):** dodanie domieszek powoduje powstawanie dziur (brak elektronów), które stają się nośnikami prądu (ładunek dodatni).
 
 ## 2. Podstawowe elementy półprzewodnikowe
 
 - Diody: działają jak zawory, puszczają prąd tylko w jedną stronę.
 - Tranzystory: to klucze sterujące lub wzmacniacze sygnału.
 - Układy scalone: to całe systemy zamknięte w jednej obudowie.
-- Elementy mocy: służą do sterowania dużym prądem
+- Elementy mocy: służą do sterowania dużym prądem.
 
-## 3. Diody – zasada działania i zastosowanie
+## 3. Diody: zasada działania i zastosowanie
 
 **Zasada działania:**
 
 - Element przepuszcza prąd tylko w jednym kierunku (polaryzacja przewodzenia).
 - W kierunku zaporowym prąd nie płynie (izolator).
 
-**Główne zastosowanie – Prostownik:**
+**Główne zastosowanie, prostownik:**
 
 - Zamiana prądu przemiennego (AC) na prąd stały (DC).
 - Niezbędny element każdego zasilacza i ładowarki.
 
-**Mostek Graetza:** Układ 4 diod wykorzystujący obie połówki napięcia przemiennego (najefektywniejsze prostowanie).
+**Mostek Graetza:** układ 4 diod wykorzystujący obie połówki napięcia przemiennego (najefektywniejsze prostowanie).
 
-## 4. Tranzystory – rodzaje i zastosowanie
+## 4. Tranzystory: rodzaje i zastosowanie
 
-**Funkcja:** Elementy aktywne sterujące przepływem prądu.
+**Funkcja:** elementy aktywne sterujące przepływem prądu.
 
-**Tranzystory Bipolarne:**
+**Tranzystory bipolarne:**
 
 - Sterowane prądem.
-- Zastosowanie: Wzmacniacze sygnałów, proste układy sterujące.
+- Zastosowanie: wzmacniacze sygnałów, proste układy sterujące.
 
-**Tranzystory Unipolarne:**
+**Tranzystory unipolarne:**
 
 - Sterowane napięciem (polem elektrycznym).
-- Zastosowanie: Procesory, pamięci, elektronika cyfrowa.
+- Zastosowanie: procesory, pamięci, elektronika cyfrowa.
 
 **Tryby pracy:**
 
-- Klucz: (Stan 0/1) – elektronika cyfrowa.
-- Wzmacniacz: (Wzmocnienie sygnału) – audio, radio.
+- Klucz (stan 0/1): elektronika cyfrowa.
+- Wzmacniacz (wzmocnienie sygnału): audio, radio.
 
-## 5. Układy scalone – miniaturyzacja
+## 5. Układy scalone: miniaturyzacja
 
-- Definicja: Połączenie tysięcy (lub miliardów) tranzystorów i diod w jednej strukturze krzemowej.
+- Definicja: połączenie tysięcy (lub miliardów) tranzystorów i diod w jednej strukturze krzemowej.
 
 **Rodzaje:**
 
-- Cyfrowe: Procesory, Mikrokontrolery, Pamięci (logika 0/1).
-- Analogowe: Wzmacniacze operacyjne, układy radiowe.
-- Mieszane: Przetworniki A/C (Analogowo-Cyfrowe).
-- Zalety: Małe rozmiary, wysoka niezawodność, niski koszt produkcji.
+- Cyfrowe: procesory, mikrokontrolery, pamięci (logika 0/1).
+- Analogowe: wzmacniacze operacyjne, układy radiowe.
+- Mieszane: przetworniki A/C (analogowo-cyfrowe).
 
-## 6. Elementy mocy – tyrystory i triaki
+**Zalety:** małe rozmiary, wysoka niezawodność, niski koszt produkcji.
 
-**Zadanie:** Sterowanie dużymi prądami i napięciami (energetyka, AGD).
+## 6. Elementy mocy: tyrystory i triaki
 
-- Tyrystor: Działa jak „sterowana dioda” (prąd płynie w jedną stronę po impulsie).
-- Zastosowanie: Prostowniki sterowane.
-- Triak: Działa dwukierunkowo (steruje prądem przemiennym AC).
+**Zadanie:** sterowanie dużymi prądami i napięciami (energetyka, AGD).
+
+- Tyrystor działa jak sterowana dioda (prąd płynie w jedną stronę po impulsie).
+- Zastosowanie: prostowniki sterowane.
+- Triak działa dwukierunkowo (steruje prądem przemiennym AC).
 - Zastosowanie:
-  - Ściemniacze oświetlenia.
-  - Regulacja obrotów silników (wiertarki, odkurzacze).
-  - Układy „miękkiego startu”.
+  - ściemniacze oświetlenia,
+  - regulacja obrotów silników (wiertarki, odkurzacze),
+  - układy miękkiego startu.
 
-## 7. Nowoczesne elementy mocy – IGBT
+## 7. Nowoczesne elementy mocy: IGBT
 
 **IGBT (Insulated Gate Bipolar Transistor):**
 
 - Hybryda łącząca zalety tranzystora MOSFET (szybkość, sterowanie napięciowe) i bipolarnego (duży prąd).
 
-**Dlaczego to „Headliner” rynku?**
+**Dlaczego to najważniejszy element na rynku?**
 
 - Wypiera tradycyjne tyrystory w większości zastosowań.
 - Kluczowy element w samochodach elektrycznych (falowniki), pociągach i OZE (fotowoltaika, wiatraki).
 
-**Tradycyjne Tyrystory i Triaki:**
+**Tradycyjne tyrystory i triaki:**
 
-- Obecnie stosowane głównie w systemach o najwyższych mocach (energetyka zawodowa) lub prostym sprzęcie AGD.
+- Obecnie stosowane głównie w systemach o najwyższych mocach (energetyka zawodowa) lub w prostym sprzęcie AGD.
