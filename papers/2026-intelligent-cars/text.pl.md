@@ -59,6 +59,10 @@ Klasyfikacja SAE jest użyteczna, ale bywa nadmiernie upraszczana. Poziom nie op
 
 *Źródło: opracowanie własne na podstawie [30] i [24].*
 
+![Sześć poziomów: kto kieruje, kto obserwuje drogę, kto ratuje przy awarii](../../docs/assets/levels.pl.png)
+
+*Rysunek nowy, z grudnia 2026.*
+
 ## 5. Architektura techniczna inteligentnego samochodu
 
 ### 5.1. Sensory i percepcja otoczenia
@@ -82,6 +86,10 @@ W praktyce fuzja sensorów może zachodzić na kilku poziomach. Fuzja niskiego p
 | V2X | Informacja spoza zasięgu sensorów pojazdu | Zależność od infrastruktury, standardów i zabezpieczeń | Ostrzeganie, kooperacyjne manewry, priorytet sygnalizacji |
 
 *Źródło: opracowanie własne na podstawie [43], [29], [27] oraz Słupski et al. [32].*
+
+![Czujniki z tabeli na jadącym samochodzie](../../docs/assets/sensors.pl.gif)
+
+*Rysunek nowy, z grudnia 2026.*
 
 ### 5.2. Jednostki obliczeniowe i architektura elektryczno-elektroniczna
 
@@ -163,6 +171,8 @@ W przyszłości możliwa jest integracja inteligentnych pojazdów z inteligentn�
 
 W inteligentnym samochodzie diagnostyka jest równie ważna jak percepcja otoczenia. Pojazd ma dziesiątki lub setki sterowników, które monitorują napięcia, temperatury, ciśnienia, prądy, sygnały czujników, błędy komunikacji i parametry wykonawcze. Klasyczna diagnostyka OBD polega na odczycie kodów usterek i parametrów bieżących, ale w pojazdach inteligentnych rośnie znaczenie diagnostyki predykcyjnej, analizy trendów oraz automatycznej oceny, czy dany problem wpływa na dostępność funkcji ADAS lub ADS. Przykładowy odczyt parametrów z modułów pojazdu pokazano na rysunku 1.
 
+![Tester z mapą modułów w samochodzie](../../docs/photos/tester_topology.webp)
+
 **Rysunek 1. Odczyt parametrów pokładowych podczas diagnostyki pojazdu.**
 
 *Źródło: opracowanie własne autorów.*
@@ -171,17 +181,21 @@ Słupski i Goleman [31] zwracają uwagę, że diagnostyka techniczna jest kluczo
 
 > **Uwaga, grudzień 2026.** Symulacja z tego repozytorium pokazuje taki przypadek. Przepływomierz, który zaniża, i nieszczelny dolot dają ten sam objaw: sterownik dodaje paliwa. Różnicę widać dopiero po zmianie warunków. Na biegu jałowym korekty wynoszą 25 % i 33 %, przy dużym przepływie powietrza 24 % i 2 %.
 
-**Rysunek 2. Diagnostyka pojazdu przez złącze OBD i tester serwisowy.**
+**Rysunek 2. Diagnostyka pojazdu przez złącze OBD i tester serwisowy.** *Zdjęcia tu nie ma, widać na nim twarze.*
 
 *Źródło: opracowanie własne autorów.*
 
 W pracy Słupski et al. [32] zaproponowano alternatywną metodę diagnostyczną, w której moduły pokładowe traktowane są jako miejsce pozyskiwania niezbędnych parametrów eksploatacyjnych przy trudnych usterkach. To podejście jest bliskie idei inteligentnego pojazdu: zamiast polegać wyłącznie na zewnętrznym przyrządzie, wykorzystuje się dane już dostępne w sieci pojazdu. Zbliżony problem opisują Słupski, Lipsha, Kril i Salo [33], zwracając uwagę na trudności interpretacji błędów generowanych przez systemy samodiagnozy w motoryzacji. Jeżeli dane z modułów nie wystarczają, analizę uzupełnia się pomiarami sygnałów elektrycznych, czego przykładem jest rysunek 3.
+
+![Oscyloskop na otwartej komorze silnika](../../docs/photos/oscilloscope_engine_bay.webp)
 
 **Rysunek 3. Pomiary oscyloskopowe sygnałów w komorze silnika.**
 
 *Źródło: opracowanie własne autorów.*
 
 Diagnostyka ma również wymiar bezpieczeństwa funkcjonalnego. Jeżeli kamera jest zasłonięta, radar zgłasza błąd, moduł hamulcowy pracuje w trybie awaryjnym albo komunikacja Ethernet traci pakiety, pojazd powinien ograniczyć dostępność funkcji automatyzacji. System inteligentny musi nie tylko działać, kiedy wszystko jest sprawne, ale także rozpoznawać degradację i informować użytkownika o ograniczeniach. W samochodzie poziomu 2 może to oznaczać wyłączenie centrowania na pasie, a w systemie poziomu 4 przejście do manewru minimalnego ryzyka. Dlatego weryfikacja instalacji elektrycznej i połączeń, pokazana na rysunku 4, pozostaje praktycznie ważna również w pojazdach nasyconych oprogramowaniem.
+
+![Dłonie przy wiązce przewodów](../../docs/photos/wiring_check.webp)
 
 **Rysunek 4. Prace przy instalacji elektrycznej i weryfikacja połączeń.**
 
@@ -302,7 +316,7 @@ W perspektywie kierunku Inżynierskie zastosowania informatyki w elektrotechnice
 
 ## Bibliografia
 
-> **Uwaga, grudzień 2026.** Spis jest taki jak w oryginale. Pozycja [25] nie jest cytowana w tekście, w [32] numer rekordu w linku jest inny niż numer rekordu książki (34833), a link w [33] prowadzi do listy rozdziałów, nie do rozdziału. Więcej na [liście źródeł](../../reading-list.pl.md).
+> **Uwaga, grudzień 2026.** Spis jest taki jak w oryginale. Pozycja [25] nie jest cytowana w tekście, a adres w [33] prowadzi do listy rozdziałów, nie do rozdziału. Więcej na [liście źródeł](../../reading-list.pl.md).
 
 [1] 5G Automotive Association. (n.d.). 5G-V2X onward. Pobrano 31 maja 2026 r. z https://5gaa.org/5g-technology/
 

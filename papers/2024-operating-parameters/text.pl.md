@@ -24,7 +24,9 @@ Pod względem wartości parametry mogą być nominalne, odpowiadające wartości
 
 Rodzaj mierzonych wielkości obejmuje parametry fizyczne (temperatura, ciśnienie, prędkość), chemiczne (skład paliwa, oleju) oraz elektryczne (napięcie, prąd). Wpływ na środowisko uwzględnia parametry związane z emisją i ilością odpadów. Wreszcie, parametry mogą być klasyfikowane ze względu na dostępność pomiaru: bezpośrednie parametry muszą być mierzone bezpośrednio, natomiast pośrednie parametry wymagają dodatkowych badań i obliczeń.
 
-**Rys. 1. Klasyfikacja parametrów eksploatacyjnych ze względu na różne kryteria**
+![Siedem kryteriów z tekstu jako foldery](../../docs/assets/parameters.pl.png)
+
+**Rys. 1. Klasyfikacja parametrów eksploatacyjnych ze względu na różne kryteria** *Rysunek nowy, z grudnia 2026.*
 
 ## 3. Narzędzia do pomiaru parametrów eksploatacyjnych
 
@@ -44,7 +46,7 @@ Skanery OBD1 obsługują samochody sprzed 1996 roku i zazwyczaj działają tylko
 
 > **Uwaga, grudzień 2026.** Rok 1996 dotyczy Stanów Zjednoczonych. W Unii Europejskiej odpowiednik, EOBD z dyrektywy 98/69/WE, objął nowe typy aut benzynowych od 2000 roku, wszystkie nowe auta benzynowe od 2001 roku, a osobowe z silnikiem Diesla od 2003 i 2004 roku. Europejskie auto z 1998 roku może więc nie odpowiadać skanerowi OBD-II, choć ma takie samo gniazdo.
 
-**Rys. 2. Porównanie skanerów diagnostycznych OBD1 i OBD2**
+**Rys. 2. Porównanie skanerów diagnostycznych OBD1 i OBD2** *Rysunku tu nie ma, nie był własny. Powtarzał zdania powyżej.*
 
 ## 4. Czujniki stosowane w różnych układach funkcjonalnych do uzyskania niezbędnych parametrów
 

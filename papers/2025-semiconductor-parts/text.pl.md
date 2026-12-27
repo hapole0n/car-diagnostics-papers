@@ -58,6 +58,10 @@ Prezentacja, Oleh Kropyva
 - Klucz (stan 0/1): elektronika cyfrowa.
 - Wzmacniacz (wzmocnienie sygnału): audio, radio.
 
+![Mostek z czterech diod i tranzystor, który włącza żarówkę](../../docs/assets/parts.gif)
+
+*Rysunek nowy, z grudnia 2026.*
+
 ## 5. Układy scalone: miniaturyzacja
 
 - Definicja: połączenie tysięcy (lub miliardów) tranzystorów i diod w jednej strukturze krzemowej.
