@@ -1,3 +1,5 @@
+[Strona tej pracy](README.pl.md) | [Tekst bez zmian](../../coursework/2025_semiconductor_parts.pl.md) | Wersja do czytania: poprawiony język, uwagi z grudnia 2026 są w ramkach.
+
 # Zastosowanie podstawowych elementów półprzewodnikowych
 
 Prezentacja, Oleh Kropyva

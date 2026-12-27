@@ -443,15 +443,16 @@ def parts() -> None:
 FILMS = {"banner": banner, "race": race, "loop": loop, "parts": parts}
 
 
-def main() -> None:
+def main(table: dict) -> None:
+    """Draws the pictures named on the command line, or all of the table."""
     names = sys.argv[1:]
     if "--films" in names:
         k = names.index("--films")
         MP4.append(Path(names[k + 1]))
         del names[k : k + 2]
-    for name in names or FILMS:
-        FILMS[name]()
+    for name in names or table:
+        table[name]()
 
 
 if __name__ == "__main__":
-    main()
+    main(FILMS)

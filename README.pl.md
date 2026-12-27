@@ -51,7 +51,7 @@ Poza tym repozytorium, ale na ten sam temat:
 
 Powód: 8 g/s powietrza zamiast 10 g/s to normalny odczyt, tylko przy wolniejszej jeździe. Spaliny robią się jednak ubogie, więc sterownik dodaje 25 % paliwa, a to nie jest normalne przy żadnej prędkości. Korekty nie mierzy żaden czujnik, sterownik ją oblicza, a mówi ona o przepływomierzu więcej niż on sam.
 
-Dla innych czujników zdanie z 2024 roku bywa prawdziwe:
+Dla czujnika temperatury cieczy zdanie z 2024 roku się zgadza. Przy innych usterkach jest inaczej:
 
 | Usterka | Pierwszy parametr | Odczyt samego czujnika |
 |---|---|---|
@@ -116,7 +116,7 @@ flowchart LR
 |---|---|
 | Pierwsze sprawne auta były zbyt idealne. Korekta krótkoterminowa wygrywała w 38 z 40 aut, przy błędzie 1,9 %. | Prawdziwe korekty zmieniają się też przez opary paliwa ze zbiornika i dlatego, że żaden czujnik nie jest równie dokładny na biegu jałowym i przy dużym przepływie. Gdy model ma jedno i drugie, korekta krótkoterminowa nie jest już pierwsza. |
 | Przy starej usterce program interpolował poniżej najmniejszego sprawdzonego błędu i podawał 0,5 %. | Teraz podaje najmniejszy sprawdzony błąd, 1 %, a wykres dodaje „or less”, czyli „lub mniej”. |
-| Gdy plik PDF z 2026 roku stawał się tekstem, siedem akapitów zrosło się na granicach stron. | Poprawiony został krok, który znajduje początek akapitu, a słowa zostały porównane jedno po drugim. |
+| Gdy plik PDF z 2026 roku stawał się tekstem, cztery akapity połączyły się z poprzednimi. | Poprawiony został krok, który znajduje początek akapitu, a słowa z PDF i z pliku tekstowego zostały policzone i porównane. |
 | Bibliografia z 2024 roku była pusta, a z 44 pozycji z 2026 roku jedna nie jest nigdzie cytowana. | Uwagi w tekstach i [lista źródeł](reading-list.pl.md). |
 
 ## Uruchomienie

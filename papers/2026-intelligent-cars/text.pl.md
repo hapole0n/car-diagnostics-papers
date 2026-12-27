@@ -1,3 +1,5 @@
+[Strona tej pracy](README.pl.md) | [Tekst bez zmian](../../coursework/2026_intelligent_cars.pl.md) | Wersja do czytania: poprawiony język, uwagi z grudnia 2026 są w ramkach.
+
 # Inteligentne samochody
 
 Referat akademicki

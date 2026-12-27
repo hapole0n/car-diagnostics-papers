@@ -51,7 +51,7 @@ The [reading list](reading-list.md) says what the texts are based on and which e
 
 The reason: 8 g/s of air instead of 10 g/s is a normal reading, only for a slower drive. But the exhaust becomes lean, so the control unit adds 25 % of fuel, and that is not normal at any speed. No sensor measures the trim, it is calculated, and it says more about the air flow sensor than the sensor does.
 
-The sentence of 2024 does hold for other sensors:
+The sentence of 2024 holds for the coolant sensor. With the other faults it is different:
 
 | Fault | First value | Value of the sensor itself |
 |---|---|---|
@@ -116,7 +116,7 @@ flowchart LR
 |---|---|
 | The first healthy cars were too perfect. The short term trim won in 38 of 40 cars, at an error of 1.9 %. | Real trims also move because of petrol vapour from the tank and because no sensor is equally exact at idle and at full air. With both in the model the short term trim is not first any more. |
 | With an old fault the program interpolated below the smallest error that it had tested, and printed 0.5 %. | It now gives the smallest tested error, 1 %, and the chart says "or less". |
-| When the PDF of 2026 became a text file, seven paragraphs grew together at the page breaks. | The step that finds the beginning of a paragraph was corrected, the words were compared one by one. |
+| When the PDF of 2026 became a text file, four paragraphs were joined to the one before them. | The step that finds the beginning of a paragraph was corrected, and the words of the PDF and of the text file were counted and compared. |
 | The bibliography of 2024 was empty, and of the 44 entries of 2026 one is never cited. | Notes in the texts and the [reading list](reading-list.md). |
 
 ## Run it

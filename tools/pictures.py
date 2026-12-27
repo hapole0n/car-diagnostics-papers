@@ -3,14 +3,13 @@ cards, photos in windows, and two charts from results.json.
 
     python tools/pictures.py                 # all
     python tools/pictures.py charts photos   # some
+    python tools/pictures.py sensors --films out   # the film also as mp4 (needs ffmpeg)
 """
 
 from __future__ import annotations
 
-import sys
-
 import numpy as np
-from films import AIR, OUT, RESULTS, ROOT, STEEL, diode, dots, save, wrap
+from films import AIR, OUT, RESULTS, ROOT, STEEL, diode, dots, main, save, wrap
 from okna import BLACK, BLUE, GOLD, GREEN, NAVY, RED, SCOPE, TEAL, WHITE, Box, Screen
 from ostre import Ostry, kadr
 from PIL import Image
@@ -367,5 +366,4 @@ def charts() -> None:
 PICTURES = {f.__name__: f for f in (parameters, levels, sensors, cards, photos, charts)}
 
 if __name__ == "__main__":
-    for picture in sys.argv[1:] or PICTURES:
-        PICTURES[picture]()
+    main(PICTURES)

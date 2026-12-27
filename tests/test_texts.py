@@ -122,7 +122,7 @@ def test_twenty_notes():
 def test_corrections_changed_no_number(old, folder):
     """Without notes and pictures the reading version has the same numbers as the original, in the same quantity."""
     lines = read(f"papers/{folder}/text.pl.md").splitlines()
-    now = "\n".join(x for x in lines if not x.startswith((">", "![", "*Rysunek nowy")))
+    now = "\n".join(x for x in lines if not x.startswith((">", "![", "*Rysunek nowy", "[Strona")))
     now = re.sub(r"\*(Rysunek nowy|Rysunku tu|Zdjęcia tu)[^*]+\*", "", now)
     before = read(f"coursework/{old}.pl.md")
     before = re.sub("[1-4]\ufe0f\u20e3", "", before)  # the slides had four numbers as emoji

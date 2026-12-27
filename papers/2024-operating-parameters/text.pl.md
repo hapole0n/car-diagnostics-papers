@@ -1,3 +1,5 @@
+[Strona tej pracy](README.pl.md) | [Tekst bez zmian](../../coursework/2024_operating_parameters.pl.md) | Wersja do czytania: poprawiony język, uwagi z grudnia 2026 są w ramkach.
+
 # Interpretacja wyników analizy parametrów eksploatacyjnych w samochodach
 
 Oleh Kropyva
