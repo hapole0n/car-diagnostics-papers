@@ -64,7 +64,7 @@ def small():
     return race(cars=8, healthy=16, seed=11)
 
 
-def test_air_flow_sensor_betrays_itself_last(small):
+def test_air_flow_sensor_shows_its_own_drift_last(small):
     """The trims and the calculated balance show the drift clearly earlier than the reading of the sensor."""
     found = small["faults"]["maf"]["values"]
     own = found["maf"]["median_s"] or 1200

@@ -70,7 +70,7 @@ The trims again need about half the error. It helps most to compare a car with i
 
 ### Does it depend on the assumptions?
 
-How much healthy cars differ from each other is assumed, not measured. So the race was run again with other assumptions, each time with 40 healthy cars for the limits and 30 with the fault. The numbers are the error of the air flow sensor at the alarm in %, bold is the first value, a dash means that fewer than half of the cars raised an alarm.
+How much healthy cars differ from each other is assumed, not measured. So the test was run again with other assumptions, each time with 40 healthy cars for the limits and 30 with the fault. The numbers are the error of the air flow sensor at the alarm in %, bold is the first value, a dash means that fewer than half of the cars raised an alarm.
 
 | Assumption | Measured / calculated | Both trims | Long term trim | Short term trim | Load | Sensor itself |
 |---|---|---|---|---|---|---|

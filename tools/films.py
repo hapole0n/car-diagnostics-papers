@@ -265,7 +265,7 @@ def loop() -> None:
     and the trim runs after the mixture."""
     w, h, fps = 760, 306, 12
     base = Screen(w, h)
-    title = "Why the reading of the sensor looks innocent"
+    title = "Why the reading of the sensor looks normal"
     c = base.window(6, 6, w - 12, h - 12, title, "scope", status=["drawn from formulas", "air 10 g/s all the time"])
     y, frames, trim, way = c.y + 112, [], 0.0, np.zeros(3)
     n = 11 * fps

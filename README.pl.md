@@ -70,7 +70,7 @@ Korektom znowu wystarcza mniej więcej połowa błędu. Najwięcej daje porówna
 
 ### Czy to zależy od założeń?
 
-To, jak bardzo różnią się sprawne auta, jest założone, a nie zmierzone. Dlatego wyścig został powtórzony z innymi założeniami, za każdym razem z 40 sprawnymi autami do wyznaczenia granic i 30 z usterką. Liczby to błąd przepływomierza w chwili alarmu w %, pogrubiony jest pierwszy parametr, kreska oznacza, że alarm był w mniej niż połowie aut.
+To, jak bardzo różnią się sprawne auta, jest założone, a nie zmierzone. Dlatego test został powtórzony z innymi założeniami, za każdym razem z 40 sprawnymi autami do wyznaczenia granic i 30 z usterką. Liczby to błąd przepływomierza w chwili alarmu w %, pogrubiony jest pierwszy parametr, kreska oznacza, że alarm był w mniej niż połowie aut.
 
 | Założenie | Zmierzony / obliczony | Obie korekty | Długoterminowa | Krótkoterminowa | Obciążenie | Sam czujnik |
 |---|---|---|---|---|---|---|
