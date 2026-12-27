@@ -13,7 +13,7 @@ from obd_read.engine import FULL, Fault
 ROOT = Path(__file__).parents[1]
 RESULTS = json.loads((ROOT / "results.json").read_text(encoding="utf-8"))
 GROWING = RESULTS["growing"]["faults"]
-PAGES = sorted(p for p in ROOT.rglob("*.md") if not {"coursework", ".venv", "build", "node_modules"} & set(p.parts))
+PAGES = sorted([*ROOT.glob("*.md"), *(ROOT / "papers").rglob("*.md")])
 FOLDERS = {
     "2024_operating_parameters": "2024-operating-parameters",
     "2025_semiconductor_parts": "2025-semiconductor-parts",
