@@ -76,12 +76,12 @@ def parameters() -> None:
 LEVELS = {
     EN: ("Levels of driving automation, SAE J3016", ["none", "assistance", "partial", "conditional", "high", "full"],
          ["steers, brakes", "watches the road", "helps when it fails", "where"],
-         ["everywhere", "everywhere", "everywhere", "some roads", "some places", "everywhere"], "driver", "system",
+         ["-", "limited", "limited", "limited", "limited", "everywhere"], "driver", "system",
          "Between 2 and 3 the duty to watch the road goes from the driver to the car."),
     PL: ("Poziomy automatyzacji jazdy, SAE J3016",
          ["brak", "wspomaganie", "częściowa", "warunkowa", "wysoka", "pełna"],
          ["kieruje, hamuje", "obserwuje drogę", "ratuje przy awarii", "gdzie"],
-         ["wszędzie", "wszędzie", "wszędzie", "wybrane drogi", "wybrane miejsca", "wszędzie"], "kierowca", "system",
+         ["-", "ograniczone", "ograniczone", "ograniczone", "ograniczone", "wszędzie"], "kierowca", "system",
          "Między 2 i 3 obowiązek obserwowania drogi przechodzi z kierowcy na samochód."),
 }  # fmt: skip
 WHO = [("d", "ds", "s", "s", "s", "s"), ("d", "d", "d", "s", "s", "s"), ("d", "d", "d", "d", "s", "s")]
