@@ -125,7 +125,7 @@ def notepad_text() -> list[tuple[str, bool]]:
 def banner() -> None:
     data, text = scene(), notepad_text()
     base = Screen(840, 280)
-    status = ["2024 to 2026", "texts in Polish and English"]
+    status = ["2024 to 2026", "pages in Polish and English"]
     c = base.window(8, 8, 256, 240, "car-diagnostics-papers", "notepad", menu=["File", "Edit", "Help"], status=status)
     base.text(c.x + 9, c.y + 3, "Car diagnostics", "h2", NAVY)
     base.lines(c.x + 10, c.y + 36, ["Two papers and a talk, and a", "test of one sentence:"], "lead", step=18)
