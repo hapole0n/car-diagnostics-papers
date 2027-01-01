@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0, 27 December 2026
+## 1.0.0, 1 January 2027
 
 - Three texts of 2024, 2025 and 2026 as Markdown: unchanged in `coursework/`, with corrected language and 20 notes in `papers/`.
 - One page for each text in English and Polish, the book chapter of 2025 as a citation, a reading list with the checked references.
