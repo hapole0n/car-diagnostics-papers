@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite it as below. For a single text use the names on its page.
+title: "Car diagnostics: papers, a talk and one test"
+type: software
+authors:
+  - family-names: Kropyva
+    given-names: Oleh
+version: 1.0.0
+date-released: 2027-01-01
+license: MIT
+repository-code: https://github.com/hapole0n/car-diagnostics-papers
+references:
+  - type: report
+    title: "Interpretacja wyników analizy parametrów eksploatacyjnych w samochodach"
+    authors:
+      - family-names: Kropyva
+        given-names: Oleh
+      - family-names: Salo
+        given-names: Oleh
+    year: 2024
+  - type: report
+    title: "Inteligentne samochody"
+    authors:
+      - family-names: Kropyva
+        given-names: Oleh
+      - family-names: Lipsha
+        given-names: Illia
+    year: 2026
