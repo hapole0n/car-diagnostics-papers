@@ -83,7 +83,7 @@ How much healthy cars differ from each other is assumed, not measured. So the te
 | long term trim learns four times slower | 6.9 | 9.1 | 12.0 | **5.7** | 13.8 | 15.7 |
 | first version of the model, see below | 7.2 | 7.6 | 8.4 | **1.3** | 13.8 | 15.6 |
 
-The first place changes, the last one does not: the sensor itself is last in seven cases, and in the eighth fewer than half of the cars show anything in it.
+The first place changes, but the sensor itself never comes before the air balance, both trims together or the long term trim: in seven cases it is last, and in the eighth fewer than half of the cars show anything in it.
 
 ### Sensor or hose?
 
