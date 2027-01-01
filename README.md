@@ -8,7 +8,7 @@
 
 # Car diagnostics: papers, a talk and one test
 
-Two papers and a talk from 2024 to 2026 about the diagnostics and the electronics of cars, each with a page that says in one minute what is in it. They are in Polish, the pages are in English and Polish. In December 2026 I read them again: 20 notes mark what is wrong, out of date or without a source.
+Two papers about cars and a talk about semiconductor parts, 2024 to 2026, each with a page that says in one minute what is in it. They are in Polish, the pages are in English and Polish. In December 2026 I read them again: 20 notes mark what is wrong, out of date or without a source.
 
 One sentence of 2024 could be tested: every parameter is directly tied to its sensor. In 40 simulated cars with a drifting air flow sensor it is not. **The fuel trims show the drift when the sensor is 9 % off, its own value only at 16 %, as the last of five.**
 
@@ -21,11 +21,11 @@ One sentence of 2024 could be tested: every parameter is directly tied to its se
 | | | |
 |---|---|---|
 | [![Operating parameters of cars, May 2024](docs/assets/card_2024.png)](papers/2024-operating-parameters/README.md) | [![Semiconductor parts, November 2025](docs/assets/card_2025.png)](papers/2025-semiconductor-parts/README.md) | [![Intelligent cars, May 2026](docs/assets/card_2026.png)](papers/2026-intelligent-cars/README.md) |
-| How to sort the running values of a car, which instruments read them, which errors they have. With Oleh Salo, for the symposium SNEiI 2024. | What diodes, transistors, thyristors and IGBTs do, and where they are in a car. Eight slides. | Sensors, levels of automation, diagnostics, security, law. With Illia Lipsha, 19 pages, 44 sources. |
+| How to sort the running values of a car, which instruments read them, which errors they have. With Oleh Salo, for the symposium SNEiI 2024. | What diodes, transistors, thyristors and IGBTs do. Eight slides for a seminar. | Sensors, levels of automation, diagnostics, security, law. With Illia Lipsha, for the course Internet of Things. 19 pages, 44 sources. |
 
-Not in this repository, but part of the same work:
+Not in this repository:
 
-- [a chapter in a book of 2025](papers/2025-book-chapter/README.md) about the control units of a car as a source of parameters for difficult faults, with four co-authors. The text belongs to the publisher, so there is only the citation,
+- [a chapter in a book of 2025](papers/2025-book-chapter/README.md) about the control units of a car as a source of parameters for difficult faults, by Stanisław Mikołaj Słupski, Oleh Kropyva, Sofiia Metelska, Valeryia Yurevich and Dawid Czerw. The text belongs to the publisher, so there is only the citation,
 - a talk on 10 April 2025 at the XV Symposium SNEiI in Lublin, with Valeryia Yurevich and Sofiia Metelska: *Ewolucja zastosowania sztucznej inteligencji w diagnostyce samochodowej, wprowadzana przez firmę Launch* (How the use of artificial intelligence in car diagnostics develops at the company Launch),
 - speaker at the trade fair ENERGETICS in Lublin, 18 to 20 November 2025.
 
@@ -109,7 +109,7 @@ flowchart LR
 
 **One rule for all values.** The answer depends on where the limit of each value lies, so no limit is chosen freely. Each value is averaged over 60 seconds. Its distance from the mean of 60 healthy cars at the same second of the route is counted in standard deviations of these cars. The limit is the largest distance that any of 60 *other* healthy cars reached, held for 10 seconds. A third group of 60 healthy cars checks the rule: with 13 values and two calculated ones there were 10 false alarms in 900 chances, five of them from the throttle.
 
-**The bytes are real.** Every simulated value goes through the formula of its PID in both directions, so a trim has steps of 0.78 % and a temperature steps of 1 °C, as on a tester.
+**The bytes are as in a car.** Every simulated value goes through the formula of its PID in both directions, so a trim has steps of 0.78 % and a temperature steps of 1 °C, as on a tester.
 
 ## What went wrong and what I changed
 

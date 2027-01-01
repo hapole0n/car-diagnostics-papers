@@ -20,7 +20,7 @@ Powód jest prosty. 8 g/s powietrza zamiast 10 g/s to normalny odczyt, tylko prz
 
 ## Sprawdzone ponownie w grudniu 2026
 
-Zdania w tekście zostały takie, jakie były. Każdy z tych punktów ma tam widoczną uwagę.
+Twierdzenia zostały takie, jakie były, poprawiony jest tylko język. Każdy z tych punktów ma w tekście widoczną uwagę.
 
 | Praca mówi | Co wyszło teraz |
 |---|---|

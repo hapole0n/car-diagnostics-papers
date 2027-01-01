@@ -20,7 +20,7 @@ The reason is simple. 8 g/s of air instead of 10 g/s is a normal reading, only f
 
 ## Checked again in December 2026
 
-The sentences in the text stay as they were, each of these points has a visible note there.
+The statements stay as they were, only language mistakes were corrected. Each of these points has a visible note in the text.
 
 | The paper says | What I found now |
 |---|---|

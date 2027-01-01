@@ -8,7 +8,7 @@
 
 # Diagnostyka samochodowa: dwie prace, prezentacja i jeden test
 
-Dwie prace i prezentacja z lat 2024-2026 o diagnostyce i elektronice samochodów. Każda ma stronę, która w minutę mówi, o czym jest. Teksty są po polsku, strony po polsku i angielsku. W grudniu 2026 przeczytałem je jeszcze raz: 20 uwag pokazuje, co jest błędne, nieaktualne albo bez źródła.
+Dwie prace o samochodach i prezentacja o elementach półprzewodnikowych, wszystkie z lat 2024-2026. Każda ma stronę, która w minutę mówi, o czym jest. Teksty są po polsku, strony po polsku i angielsku. W grudniu 2026 przeczytałem je jeszcze raz: 20 uwag pokazuje, co jest błędne, nieaktualne albo bez źródła.
 
 Jedno zdanie z 2024 roku dało się sprawdzić: że każdy parametr jest bezpośrednio związany ze swoim czujnikiem. Dla 40 symulowanych samochodów z rozkalibrowanym przepływomierzem powietrza to nieprawda. **Korekty paliwa pokazują usterkę, gdy czujnik myli się o 9 %, a jego własny odczyt dopiero przy 16 %, jako ostatni z pięciu parametrów.**
 
@@ -21,11 +21,11 @@ Jedno zdanie z 2024 roku dało się sprawdzić: że każdy parametr jest bezpoś
 | | | |
 |---|---|---|
 | [![Parametry eksploatacyjne samochodów, maj 2024](docs/assets/card_2024.png)](papers/2024-operating-parameters/README.pl.md) | [![Elementy półprzewodnikowe, listopad 2025](docs/assets/card_2025.png)](papers/2025-semiconductor-parts/README.pl.md) | [![Inteligentne samochody, maj 2026](docs/assets/card_2026.png)](papers/2026-intelligent-cars/README.pl.md) |
-| Jak uporządkować parametry samochodu, czym się je odczytuje i jakie mają błędy. Współpraca: Oleh Salo, sympozjum SNEiI 2024. | Co robią diody, tranzystory, tyrystory i IGBT i gdzie są w samochodzie. Osiem slajdów. | Czujniki, poziomy automatyzacji, diagnostyka, bezpieczeństwo, prawo. Współautor: Illia Lipsha, 19 stron, 44 źródła. |
+| Jak uporządkować parametry samochodu, czym się je odczytuje i jakie mają błędy. Współpraca: Oleh Salo, sympozjum SNEiI 2024. | Co robią diody, tranzystory, tyrystory i IGBT. Osiem slajdów na seminarium. | Czujniki, poziomy automatyzacji, diagnostyka, bezpieczeństwo, prawo. Referat na przedmiot Internet rzeczy, współautor: Illia Lipsha. 19 stron, 44 źródła. |
 
-Poza tym repozytorium, ale na ten sam temat:
+Poza tym repozytorium:
 
-- [rozdział w książce z 2025 roku](papers/2025-book-chapter/README.pl.md) o modułach samochodu jako źródle parametrów przy trudnych usterkach, z czworgiem współautorów. Prawa do tekstu ma wydawnictwo, więc jest tu tylko cytat bibliograficzny,
+- [rozdział w książce z 2025 roku](papers/2025-book-chapter/README.pl.md) o modułach samochodu jako źródle parametrów przy trudnych usterkach, autorzy: Stanisław Mikołaj Słupski, Oleh Kropyva, Sofiia Metelska, Valeryia Yurevich i Dawid Czerw. Prawa do tekstu ma wydawnictwo, więc jest tu tylko cytat bibliograficzny,
 - wystąpienie 10 kwietnia 2025 na XV Sympozjum SNEiI w Lublinie, z Valeryią Yurevich i Sofiią Metelską: *Ewolucja zastosowania sztucznej inteligencji w diagnostyce samochodowej, wprowadzana przez firmę Launch*,
 - udział jako prelegent w targach ENERGETICS w Lublinie, 18-20 listopada 2025.
 
