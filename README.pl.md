@@ -83,7 +83,7 @@ To, jak bardzo różnią się sprawne auta, jest założone, a nie zmierzone. Dl
 | korekta długoterminowa uczy się cztery razy wolniej | 6,9 | 9,1 | 12,0 | **5,7** | 13,8 | 15,7 |
 | pierwsza wersja modelu, zob. niżej | 7,2 | 7,6 | 8,4 | **1,3** | 13,8 | 15,6 |
 
-Pierwsze miejsce się zmienia, ale sam czujnik nigdy nie wyprzedza bilansu powietrza, obu korekt razem ani korekty długoterminowej: w siedmiu przypadkach jest ostatni, a w ósmym alarm z niego jest w mniej niż połowie aut.
+Pierwsze miejsce się zmienia, ale sam czujnik w medianie nigdy nie wyprzedza bilansu powietrza, obu korekt razem ani korekty długoterminowej: w siedmiu przypadkach jest ostatni, a w ósmym alarm z niego jest w mniej niż połowie aut.
 
 ### Czujnik czy wąż?
 
